@@ -1,0 +1,7 @@
+{
+  "name": "Галя GPT",
+  "description": "A ChatGPT-style web application using the Gemini API, featuring a collapsible sidebar and streaming responses.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
